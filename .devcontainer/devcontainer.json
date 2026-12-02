@@ -1,0 +1,11 @@
+{
+  "name": "CS3704 LLM Demo",
+  "image": "ghcr.io/cs3704-vt/ollama-drama:latest",
+  "forwardPorts": [11434],
+  "containerEnv": { "OLLAMA_MODELS": "/ollama-models" },
+  "postStartCommand": "bash .devcontainer/start-ollama.sh",
+  "remoteUser": "vscode",
+  "customizations": {
+    "vscode": { "extensions": ["ms-python.python"] }
+  }
+}
