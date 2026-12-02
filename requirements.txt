@@ -1,2 +1,4 @@
-ollama>=0.4
+gradio
+requests>=2.31.0
 pytest>=8
+ollama>=0.4

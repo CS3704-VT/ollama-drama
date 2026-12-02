@@ -1,8 +1,10 @@
 # syntax=docker/dockerfile:1
 FROM mcr.microsoft.com/devcontainers/python:3.12-bookworm
 
-# Ollama server + CLI
-RUN curl -fsSL https://ollama.com/install.sh | sh
+# Ollama server + CLI (current releases ship .tar.zst only, so install.sh needs zstd)
+RUN apt-get update && apt-get install -y --no-install-recommends zstd \
+    && curl -fsSL https://ollama.com/install.sh | sh \
+    && rm -rf /var/lib/apt/lists/*
 
 # Shared model dir: root pre-pulls at build time; the non-root runtime user
 # (vscode) reads the same models.
