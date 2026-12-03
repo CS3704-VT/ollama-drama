@@ -62,7 +62,7 @@ Discuss with a partner and record for submission how this answer is different fr
 For the final activity, you will use what you learned to create a customized study chatbot that incorporates the content from this course (i.e., to help review and prepare for the final exam).
 
 1. With a partner/small group, identify essential topics that should be included in the chatbot’s knowledge base (see the study guide [here](https://github.com/CS3704-VT/Course/blob/main/resources/FinalStudyGuide.md)).
-2. Based on your discussion, find the corresponding markdown file for the essential lecture content [here](https://drive.google.com/drive/folders/1-GvaEgLt-5s7aUk5nhSCRUmaibrO5PYR?usp=drive_link).
+2. Based on your discussion, find the corresponding markdown file for the essential lecture content [here](https://github.com/CS3704-VT/Course/tree/main/resources/lectures/md).
 3. Load the relevant lecture materials into the system and customize the chatbots responses to help users study course concepts.
 4. Swap chatbots with another group to take turns interacting with the chatbots, testing various questions based on the lecture materials.
 5. _Reflection:_ Discuss the overall performance of the chatbot and identify areas for improvement.
