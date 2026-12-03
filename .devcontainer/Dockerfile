@@ -16,7 +16,8 @@ RUN nohup ollama serve > /tmp/ollama-build.log 2>&1 & \
     until curl -s http://localhost:11434/ >/dev/null 2>&1; do sleep 1; done && \
     ollama pull qwen3:0.6b && \
     ollama pull qwen2.5:0.5b && \
-    pkill -x ollama || true
+    (pkill -x ollama || true) && \
+    chown -R vscode:vscode /ollama-models
 
 # Python deps for the activity
 COPY requirements.txt /tmp/requirements.txt
