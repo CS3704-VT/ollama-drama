@@ -2,6 +2,10 @@
 
 Welcome to **Ollama Drama**, a hands-on workshop where you'll learn to run, prompt, and customize LLMs locally using [Ollama](https://ollama.com/).
 
+
+> [!IMPORTANT]
+> 🎓 **CS3704 course fork.** This is the Virginia Tech CS3704 fork of [omaciel/ollama-drama](https://github.com/omaciel/ollama-drama). The course copy lives at **[CS3704-VT/ollama-drama](https://github.com/CS3704-VT/ollama-drama)**. Course-specific instructions are in **[ACTIVITY.md](ACTIVITY.md)**; this README is the upstream documentation.
+
 ## 🎯 Goals
 
 By the end of this workshop, you will:
